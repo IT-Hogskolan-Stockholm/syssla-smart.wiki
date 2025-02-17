@@ -83,12 +83,12 @@
 - **Lista sysslor** (Visa alla sysslor med redigera/ta bort-knappar)  
 - **Markera syssla som klar** (Checkbox för att markera syssla som klar)  
 - **Redigera sysslor** (Redigera-knapp)   
+- **Ta bort sysslor** (Swipea vänster via vue3-touch-events)
 - **Synka hushåll** (Mocka synkning via hushållskod-input)  
 - **Navigationsmeny** (Statisk version, utan funktion)  
 
 ### **Fördelning av sysslor**  
 - **Tilldela syssla till person** (Drag-and-drop via vue-draggable)  
-- **Ta bort sysslor** (Dra till papperskorgen)
 - **Sortera lista efter deadline/person** (Knappar för sortering)  
 - **Slumpa tilldelning av sysslor** (Använd Math.random)  
 - **Omfördela sysslor** (Möjlighet att byta ansvarig) 
