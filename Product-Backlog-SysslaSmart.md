@@ -12,7 +12,7 @@
    - "Som användare vill jag kunna sortera listan på användare eller deadline för att få en bättre översikt vad som behöver göras av vem eller i närtid"
 
 2. **Tilldela sysslor**   
-   - "Som användare vill jag kunna dra-och-släppa en syssla till en person så att ansvaret är tydligt"  
+   - "Som användare vill jag kunna tilldela en syssla till en person så att ansvaret är tydligt"  
    - "Som användare vill jag kunna slumpa tilldelning av alla osläppta sysslor så att fördelningen blir rättvis."
 
 #### **B. Påminnelser & deadline**  
@@ -63,6 +63,7 @@
      - _Exempel: Kan inte implementera pushnotiser utan att först ha deadline-funktionalitet._
   - Vilket PBI minskar risken för misslyckande?
      - _Exempel: Testa "dra-och-släpp"-bibliotek tidigt för att se om det fungerar. _
+       **!** _2025-02-17: Skrotar idén med drag-and-drop då det inte är idealt på mobila enheter UX-mässigt. _
 
 - **Föreslagna sprintmål:**  
   - **Sprint 1:** Grundläggande funktionalitet: Skapa, redigera, UI och enklare interaktioner.  
@@ -88,7 +89,7 @@
 - **Navigationsmeny** (Statisk version, utan funktion)  
 
 ### **Fördelning av sysslor**  
-- **Tilldela syssla till person** (Drag-and-drop via vue-draggable)  
+- **Tilldela syssla till person** (Klicka på syssla och få upp en modal för att välja användare)  
 - **Sortera lista efter deadline/person** (Knappar för sortering)  
 - **Slumpa tilldelning av sysslor** (Använd Math.random)  
 - **Omfördela sysslor** (Möjlighet att byta ansvarig) 
@@ -113,4 +114,5 @@
 - Statistik-sida med mest aktiva användare  
 - Inställningar för användare (Skapa ny route: Inställningar)
 - Färgteman  
+- Snyggare progress bar för belöning, cirkel
 - Progress bar för veckans sysslor
